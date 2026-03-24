@@ -30,3 +30,4 @@ python src/pipeline.py
 
 # Launch dashboard
 streamlit run src/app.py
+# -Crypto-Voltality-Predictor-
