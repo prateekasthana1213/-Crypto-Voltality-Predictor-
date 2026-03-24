@@ -1,0 +1,21 @@
+# Data (large files)
+data/
+*.csv
+
+# Models (will regenerate)
+models/
+output/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
